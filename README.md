@@ -30,7 +30,9 @@ Automatic selection is enabled by default, but not guaranteed on every prompt. I
 
 ## MCP alignment and updates
 
-The 13-tool connector version 0.1.0-alpha.3 includes readable-source guidance and complete supported attachment-text continuation. Skills do not add these runtime capabilities. Install skills independently; an MCP update requires a reviewed source checkout, the implementation repository's supported preparation steps, and a restart of its client connection. Preserve the profile, registration and credential entry; no new secret entry is required by an instruction-only update. Do not pull over a dirty checkout or use a scratch runtime as a permanent registration.
+The 13-tool connector provides readable-source guidance and supports attachment-text continuation. Update the connector independently using its [source upgrade and troubleshooting guide](https://github.com/moonishaider/buzz-context-mcp/blob/main/docs/SETUP.md#updating-an-existing-installation). Preserve the profile, registration and credential entry, then reconnect and verify a fresh read.
+
+If the connector reports `UNSUPPORTED_AUTH`, follow the connector's troubleshooting guidance. Installing the skills cannot resolve relay authentication. No skill reinstall is needed for the optional-federation fix.
 
 For a skills update, review the new commit and compare local modifications before replacement. Rollback can restore the recorded prior skill files. Uninstall removes only the three installed skill directories after checking ownership/customization; it does not disconnect or remove Buzz credentials.
 
